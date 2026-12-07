@@ -62,7 +62,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 :root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
 /*# sourceURL=global-styles-inline-css */
 </style>
-<link rel="stylesheet" id="contact-form-7-css" href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7" media="all">
+<link rel="stylesheet" id="gcr-forms-css" href="/gcr-forms.css?ver=1">
 <link rel="stylesheet" id="nestland-main-css-css" href="/wp-content/plugins/nestland-core/elementor/assets/css/nestland-elementor.css?ver=1.1" media="all">
 <link rel="stylesheet" id="ajax-filter-css" href="/wp-content/plugins/nestland-core/library/extension/ttc-ajax-filter/assets/css/ttc-ajax-filter.css?ver=7.1.2" media="all">
 <link rel="stylesheet" id="nestland-core-css" href="/wp-content/plugins/nestland-core/public/css/nestland-core-public.css?ver=1.1" media="all">
@@ -330,24 +330,22 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                                             </a>
                                         </div>
                                     </div></div></section><section id="text-3" class="widget widget_text nl-widget has_fade_anim"><h4 class="widget-title nl-font-heading nl-fs-22 nl-lh-26 nl-color-black pb-15">Have Any Question?</h4>			<div class="textwidget">
-<div class="wpcf7 no-js" id="wpcf7-f98-o1" lang="en-US" dir="ltr" data-wpcf7-id="98">
-<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
-<form action="/project-category/rent/?simply_static_page=11283#wpcf7-f98-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
-<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="98"><input type="hidden" name="_wpcf7_version" value="6.1.7"><input type="hidden" name="_wpcf7_locale" value="en_US"><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f98-o1"><input type="hidden" name="_wpcf7_container_post" value="0"><input type="hidden" name="_wpcf7_posted_data_hash" value="">
-</fieldset>
-<div class="wpcf7-turnstile cf-turnstile" data-sitekey="0x4AAAAAAB1lusvFQt2OeYJV" data-response-field-name="_wpcf7_turnstile_response"></div>
-
+<div class="gcr-form-wrap">
+<form action="https://forms.gcr-global.com/send.php" method="post" class="gcr-form" aria-label="Contact form" novalidate>
+<input type="hidden" name="_back" value="/project-category/rent/">
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="website_url" value="" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other"></div>
 <div class="form-group sidebar_form">
-                                        <input type="text" class="form-control nlv2_input-stylev2 pl-20 rounded-0 mt-10" placeholder="Full name" id="Name">
-                                        <input type="text" class="form-control nlv2_input-stylev2 pl-20 rounded-0 mt-10" placeholder="Phone Nubmer" id="phone">
-                                        <textarea class="form-control nbv2_input nbv2_form_text pl-20 pb-10 mt-10 nl-boxshadow-none rounded-0" id="textarea" placeholder="Message here.." name="textarea" rows="3"></textarea>
+                                        <input type="text" name="name" class="form-control nlv2_input-stylev2 pl-20 rounded-0 mt-10" placeholder="Full name" id="Name" autocomplete="name" maxlength="200" required aria-required="true">
+                                        <input type="tel" name="phone" class="form-control nlv2_input-stylev2 pl-20 rounded-0 mt-10" placeholder="Phone Number" id="phone" autocomplete="tel" maxlength="40" required aria-required="true">
+                                        <textarea class="form-control nbv2_input nbv2_form_text pl-20 pb-10 mt-10 nl-boxshadow-none rounded-0" id="textarea" placeholder="Message here.." name="message" rows="3" maxlength="2000"></textarea>
+                                        <div class="gcr-turnstile mt-10"><div class="cf-turnstile" data-sitekey="0x4AAAAAAF3nwn6YnOm37mYa" data-size="flexible"></div></div>
                                         <div class="nl__section-button nl-about-button">
-                                            <a href="#" class="nl-fs-14 nl-color-white nl-lh-25 nl-fw-500 nl-font-body nl-bg-color-brown pt-15 pb-15 pl-30 pr-30 overflow-hidden d-block text-center mt-10  position-relative nl-color-black nl-button-brown-color-hover rounded-0">
+                                            <button type="submit" class="gcr-submit nl-fs-14 nl-color-white nl-lh-25 nl-fw-500 nl-font-body nl-bg-color-brown pt-15 pb-15 pl-30 pr-30 overflow-hidden d-block text-center mt-10  position-relative nl-color-black nl-button-brown-color-hover rounded-0">
                                                 <span class="nl__btn-hover-text-style position-relative z-1 nl-color-white">Request a call back</span>
                                                 <span class="nl__btn-hover-style nl-button-bg-white-color-hover"></span>
-                                            </a>
+                                            </button>
                                         </div>
-                                    </div><div class="wpcf7-response-output" aria-hidden="true"></div>
+                                    </div><div class="gcr-response" role="status" aria-live="polite" hidden></div>
 </form>
 </div>
 
@@ -471,27 +469,13 @@ Minnetonka, MN 55305</p>
 wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
 </script>
-<script id="swv-js" src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7"></script>
-<script id="contact-form-7-js-before">
-var wpcf7 = {
-    "api": {
-        "root": "\/wp-json\/",
-        "namespace": "contact-form-7\/v1"
-    }
-};
-//# sourceURL=contact-form-7-js-before
-</script>
-<script id="contact-form-7-js" src="/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7"></script>
 <script id="ajax-filter-js-extra">
 var filterPosts = {"nonce":"58e575eb01","ajaxUrl":"/wp-admin/admin-ajax.php","timeoutMessage":"It took to long the get the posts. Please reload the page and try again.","serverErrorMessage":"Got no response. Please reload the page and try again."};
 //# sourceURL=ajax-filter-js-extra
 </script>
 <script id="ajax-filter-js" src="/wp-content/plugins/nestland-core/library/extension/ttc-ajax-filter/assets/js/ttc-ajax-filter.js?ver=7.1.2"></script>
-<script data-wp-strategy="async" id="cloudflare-turnstile-js" src="https://challenges.cloudflare.com/turnstile/v0/api.js"></script>
-<script id="cloudflare-turnstile-js-after">
-document.addEventListener( 'wpcf7submit', e => turnstile.reset() );
-//# sourceURL=cloudflare-turnstile-js-after
-</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="/gcr-forms.js?ver=1" defer></script>
 <script id="bootstrap-js" src="/wp-content/themes/nestland/assets/js/bootstrap.bundle.min.js?ver=1.3"></script>
 <script id="lity-js" src="/wp-content/themes/nestland/assets/js/lity.min.js?ver=1.3"></script>
 <script id="gsap-js" src="/wp-content/themes/nestland/assets/js/gsap.min.js?ver=1.3"></script>

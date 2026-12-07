@@ -1,0 +1,40 @@
+/* Contact forms (static replacement for Contact Form 7).
+   Real <button type="submit"> elements that look like the theme's .nl__section-button links. */
+button.gcr-submit{appearance:none;-webkit-appearance:none;font:inherit;font-size:14px;cursor:pointer;margin:0;border-radius:0;color:#fff;letter-spacing:.168px}
+button.gcr-submit.d-block{width:100%}
+button.gcr-submit[disabled]{opacity:.7;cursor:progress}
+.nl__section-button button.gcr-submit:focus-visible{outline:2px solid #b59859;outline-offset:2px}
+.gcr-field{display:inline;position:relative}
+.gcr-turnstile{max-width:100%;min-height:65px;margin-top:20px}
+.gcr-turnstile.mb-15{margin-bottom:15px}
+.gcr-form input[aria-invalid="true"],.gcr-form textarea[aria-invalid="true"]{border-color:#dc3232}
+.gcr-form input.btn_submit[disabled]{opacity:.7;cursor:progress}
+.gcr-response{margin:20px 0 0;padding:10px 16px;border:2px solid #b59859;font-size:15px;line-height:1.5}
+.gcr-response[hidden]{display:none}
+.gcr-response.gcr-ok{border-color:#46b450}
+.gcr-response.gcr-err{border-color:#dc3232}
+/* Same look as the theme's link buttons (copied rules, selector a -> button.gcr-submit) */
+.nl__section-button button.gcr-submit{letter-spacing: 0.168px;
+  border: 1px solid var(--nl-color-white);
+  padding: 15px 28px;
+  border-radius: 50px;}
+.nl__section-button button.gcr-submit:hover{color: #ffffff;
+  z-index: 2;
+  border-color: var(--nl-color-brown);}
+.nl__section-button button.gcr-submit:hover .nl__btn-hover-style{height: 100%;
+  top: 0;}
+.nl__section-button button.gcr-submit{letter-spacing: 0.168px;
+  border: 1px solid var(--nl-color-brown);
+  padding: 15px 28px;
+  border-radius: 5px;}
+.nl__section-button button.gcr-submit:hover{color: #ffffff;
+  z-index: 2;
+  border-color: var(--nl-color-brown);}
+.nl__section-button button.gcr-submit:hover .nl__btn-hover-style{height: 100%;
+  top: 0;}
+.nlv2_newsleatter-right .nl__section-button button.gcr-submit{color: var(--nl-color-white);
+  z-index: 1;}
+.nlv2_newsleatter-right .nl__section-button button.gcr-submit:hover{color: var(--nl-color-brown);}
+.nlv2_newsleatter-right .nl__section-button button.gcr-submit{padding: 17px 28px;
+  color: var(--nl-color-white);}
+.nb-contact-form-button .nl__section-button button.gcr-submit{padding: 20px 28px;}

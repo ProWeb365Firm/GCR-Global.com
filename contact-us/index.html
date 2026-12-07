@@ -76,7 +76,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 :root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
 /*# sourceURL=global-styles-inline-css */
 </style>
-<link rel="stylesheet" id="contact-form-7-css" href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7" media="all">
+<link rel="stylesheet" id="gcr-forms-css" href="/gcr-forms.css?ver=1">
 <link rel="stylesheet" id="nestland-main-css-css" href="/wp-content/plugins/nestland-core/elementor/assets/css/nestland-elementor.css?ver=1.1" media="all">
 <link rel="stylesheet" id="ajax-filter-css" href="/wp-content/plugins/nestland-core/library/extension/ttc-ajax-filter/assets/css/ttc-ajax-filter.css?ver=7.1.2" media="all">
 <link rel="stylesheet" id="nestland-core-css" href="/wp-content/plugins/nestland-core/public/css/nestland-core-public.css?ver=1.1" media="all">
@@ -135,13 +135,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     background-color: transparent;
     color: #B59859;
 }
-.elementor-638 .elementor-element.elementor-element-caf237d .wpcf7-spinner {
-    position: absolute;
-}
 
 @media (max-width: 767px) {
-    .elementor-638 .elementor-element.elementor-element-caf237d .nb-contact-form input[name="first-name"],
-    .elementor-638 .elementor-element.elementor-element-caf237d .nb-contact-form .wpcf7-email {
+    .elementor-638 .elementor-element.elementor-element-caf237d .nb-contact-form input[name="first_name"],
+    .elementor-638 .elementor-element.elementor-element-caf237d .nb-contact-form .gcr-email {
         margin-bottom: 0;
     }
 }/* End custom CSS */
@@ -341,44 +338,41 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				<div class="elementor-element elementor-element-caf237d elementor-widget elementor-widget-shortcode" data-id="caf237d" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
 				<div class="elementor-widget-container">
 							<div class="elementor-shortcode">
-<div class="wpcf7 no-js" id="wpcf7-f659-p638-o1" lang="en-US" dir="ltr" data-wpcf7-id="659">
-<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
-<form action="/contact-us/?simply_static_page=11256#wpcf7-f659-p638-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
-<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="659"><input type="hidden" name="_wpcf7_version" value="6.1.7"><input type="hidden" name="_wpcf7_locale" value="en_US"><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f659-p638-o1"><input type="hidden" name="_wpcf7_container_post" value="638"><input type="hidden" name="_wpcf7_posted_data_hash" value="">
-</fieldset>
-<div class="wpcf7-turnstile cf-turnstile" data-sitekey="0x4AAAAAAB1lusvFQt2OeYJV" data-response-field-name="_wpcf7_turnstile_response"></div>
-
+<div class="gcr-form-wrap">
+<form action="https://forms.gcr-global.com/send.php" method="post" class="gcr-form" aria-label="Contact form" novalidate>
+<input type="hidden" name="_back" value="/contact-us/">
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="website_url" value="" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other"></div>
 <div class="nb-contact-form has_fade_anim">
     <div class="row g-15">
         <div class="col-lg-6 has_fade_anim">
-            <span class="wpcf7-form-control-wrap" data-name="first-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required nb-contact-form-inuut" aria-required="true" aria-invalid="false" placeholder="First name" value="" type="text" name="first-name"></span>
+            <span class="gcr-field"><input size="40" maxlength="100" class="nb-contact-form-inuut" required aria-required="true" placeholder="First name" value="" type="text" name="first_name" autocomplete="given-name"></span>
         </div>
         <div class="col-lg-6 has_fade_anim">
-            <span class="wpcf7-form-control-wrap" data-name="last-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required nb-contact-form-inuut" aria-required="true" aria-invalid="false" placeholder="Last name" value="" type="text" name="last-name"></span>
+            <span class="gcr-field"><input size="40" maxlength="100" class="nb-contact-form-inuut" required aria-required="true" placeholder="Last name" value="" type="text" name="last_name" autocomplete="family-name"></span>
         </div>
     </div>
     <div class="row g-15">
         <div class="col-lg-6 has_fade_anim">
-            <span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email nb-contact-form-inuut" aria-required="true" aria-invalid="false" placeholder="Your email" value="" type="email" name="your-email"></span>
+            <span class="gcr-field"><input size="40" maxlength="200" class="gcr-email nb-contact-form-inuut" required aria-required="true" placeholder="Your email" value="" type="email" name="email" autocomplete="email"></span>
         </div>
         <div class="col-lg-6 has_fade_anim">
-            <span class="wpcf7-form-control-wrap" data-name="your-phone"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel nb-contact-form-inuut" aria-required="true" aria-invalid="false" placeholder="Your phone" value="" type="tel" name="your-phone"></span>
+            <span class="gcr-field"><input size="40" maxlength="40" class="nb-contact-form-inuut" required aria-required="true" placeholder="Your phone" value="" type="tel" name="phone" autocomplete="tel"></span>
         </div>
     </div>
     <div class="row g-15">
         <div class="col-lg-6 has_fade_anim">
-            <span class="wpcf7-form-control-wrap" data-name="textarea-395"><textarea cols="40" rows="10" maxlength="2000" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="What items would you like to purchase or sell?" name="textarea-395"></textarea></span>
+            <span class="gcr-field"><textarea cols="40" rows="10" maxlength="2000" required aria-required="true" placeholder="What items would you like to purchase or sell?" name="items"></textarea></span>
         </div>
         <div class="col-lg-6 has_fade_anim">
-            <span class="wpcf7-form-control-wrap" data-name="textarea-396"><textarea cols="40" rows="10" maxlength="2000" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Please include helpful comments so we can understand your needs" name="textarea-396"></textarea></span>
+            <span class="gcr-field"><textarea cols="40" rows="10" maxlength="2000" required aria-required="true" placeholder="Please include helpful comments so we can understand your needs" name="comments"></textarea></span>
         </div>
     </div>
-<input type="hidden" name="custom_contact_form_submitted" value="1">
+    <div class="gcr-turnstile d-flex justify-content-center"><div class="cf-turnstile" data-sitekey="0x4AAAAAAF3nwn6YnOm37mYa" data-size="flexible"></div></div>
     <div class="nlv2_newsleatter-right nb-contact-form-button d-flex justify-content-center"> 
-<input class="wpcf7-form-control wpcf7-submit has-spinner btn_submit" type="submit" value="Send a message">
+<input class="btn_submit" type="submit" value="Send a message">
 
     </div>
-</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+</div><div class="gcr-response" role="status" aria-live="polite" hidden></div>
 </form>
 </div>
 </div>
@@ -507,27 +501,13 @@ Minnetonka, MN 55305</p>
 wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
 </script>
-<script id="swv-js" src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7"></script>
-<script id="contact-form-7-js-before">
-var wpcf7 = {
-    "api": {
-        "root": "\/wp-json\/",
-        "namespace": "contact-form-7\/v1"
-    }
-};
-//# sourceURL=contact-form-7-js-before
-</script>
-<script id="contact-form-7-js" src="/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7"></script>
 <script id="ajax-filter-js-extra">
 var filterPosts = {"nonce":"58e575eb01","ajaxUrl":"/wp-admin/admin-ajax.php","timeoutMessage":"It took to long the get the posts. Please reload the page and try again.","serverErrorMessage":"Got no response. Please reload the page and try again."};
 //# sourceURL=ajax-filter-js-extra
 </script>
 <script id="ajax-filter-js" src="/wp-content/plugins/nestland-core/library/extension/ttc-ajax-filter/assets/js/ttc-ajax-filter.js?ver=7.1.2"></script>
-<script data-wp-strategy="async" id="cloudflare-turnstile-js" src="https://challenges.cloudflare.com/turnstile/v0/api.js"></script>
-<script id="cloudflare-turnstile-js-after">
-document.addEventListener( 'wpcf7submit', e => turnstile.reset() );
-//# sourceURL=cloudflare-turnstile-js-after
-</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="/gcr-forms.js?ver=1" defer></script>
 <script id="bootstrap-js" src="/wp-content/themes/nestland/assets/js/bootstrap.bundle.min.js?ver=1.3"></script>
 <script id="lity-js" src="/wp-content/themes/nestland/assets/js/lity.min.js?ver=1.3"></script>
 <script id="gsap-js" src="/wp-content/themes/nestland/assets/js/gsap.min.js?ver=1.3"></script>
